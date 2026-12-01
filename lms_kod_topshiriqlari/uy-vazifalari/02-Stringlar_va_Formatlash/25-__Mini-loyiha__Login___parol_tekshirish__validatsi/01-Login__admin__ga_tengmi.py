@@ -1,1 +1,2 @@
-print(input() == 'admin')
+login = input()
+print(login == "admin")
