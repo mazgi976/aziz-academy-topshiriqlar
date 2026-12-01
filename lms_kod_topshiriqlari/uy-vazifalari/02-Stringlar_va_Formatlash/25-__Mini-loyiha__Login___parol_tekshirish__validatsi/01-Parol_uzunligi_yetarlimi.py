@@ -1,1 +1,2 @@
-print(len(input()) >= 8)
+parol = input()
+print(len(parol) >= 8)
