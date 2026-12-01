@@ -1,5 +1,3 @@
-login = input().strip()
-parol = input().strip()
-
-natija = len(login) >= 3 and len(parol) >= 8 and login != parol
-print(natija)
+login = input()
+parol = input()
+print(len(login) >= 3 and len(parol) >= 8 and login != parol)
